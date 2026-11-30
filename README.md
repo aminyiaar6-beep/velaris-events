@@ -34,7 +34,7 @@ Noms de les fotos: `hero` (portada), `logo`, `cas-plata`, `cas-or`, `cas-diamant
 
 ## Fotos
 
-Les fotos de la web (novembre 2026) són d'[Unsplash](https://unsplash.com), que permet fer-les servir gratis, també en webs d'empresa. El logo és el de Velaris Events.
+Les fotos de la web (novembre 2026) són d'[Unsplash](https://unsplash.com) i [Pexels](https://www.pexels.com), que permeten fer-les servir gratis, també en webs d'empresa. El logo és el de Velaris Events.
 
 ## Si alguna cosa es trenca
 
